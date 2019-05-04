@@ -16,3 +16,14 @@ Original (will be late documented) the core audience for this application was yo
 For current application and corresponding physical book I have opted for a sleek , modern and slightly minimal design feel with imagery and assets reflecting both eh historic and educational aspects.  The idea of taking a more minimal approach is to filter out all the unneccesary noise that can be created in some design and have the users attention primarily on the subject at hand. 
 
 ## Core Play Mechanics
+The application comprises of two distinct parts 1) An Application and 2) a physical book.
+
+**Application**
+* User can access internal wiki for additional info on key events and character in form of video or text.
+* User can scan physical book to access AR elements that provide fun & interactive learning
+
+**Book**
+* Functions as marker for app to scan
+* Provides videos when scanned
+* Provides 3D objects when scanned
+* Provides Audio cues when scanned
