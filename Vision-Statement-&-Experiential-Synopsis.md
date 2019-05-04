@@ -27,3 +27,6 @@ The application comprises of two distinct parts 1) An Application and 2) a physi
 * Provides videos when scanned
 * Provides 3D objects when scanned
 * Provides Audio cues when scanned
+
+## Setting
+The application takes place in many different locations, times and event. For the purpose of the demo I have focus on Vietnam. The book documents information in regards to the time period of the Vietnam War. 
