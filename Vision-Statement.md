@@ -9,3 +9,10 @@ Timeless Journey is an augmented reality book that aims to educate a user on key
 Compared to the vast majority of augmented reality solutions, Timeless Journey is attempting to create a more engaging atmosphere for students learning textbook history in and out of the classroom. As a subject, History is complex. Most curriculum contest of long streams of text crossed with the continuous need to memorize keys dates and figures. Students feel disconnected as if they cannot fully relate with the topic that is at hand. 
 
 Timeless Journey offers a user a alternative learning mechanic, allowing them to interact with 3D Models, Videos, Animations e.t.c to create a full spectral learning experience that resonates with those of all different learning abilities. 
+
+## Look and Feel
+Original (will be late documented) the core audience for this application was younger children. After user testings sessions and some review / refinement it was decided it would better suit those of a age group from 12 - 18 (i.e those in secondary level education)
+
+For current application and corresponding physical book I have opted for a sleek , modern and slightly minimal design feel with imagery and assets reflecting both eh historic and educational aspects.  The idea of taking a more minimal approach is to filter out all the unneccesary noise that can be created in some design and have the users attention primarily on the subject at hand. 
+
+## Core Play Mechanics
