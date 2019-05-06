@@ -24,3 +24,9 @@ The primary demographic applicable to benefit from this application is those age
 The secondary demographic applicable for this application is for children aged 6 – 11, this would cover the majority of those who are currently in primary education. The aim is that there would be a greater retention in students this age group as they would be fascinated with the novelty side of augmented reality. Design wise, the corresponding book is geared at a more child orientated audience.
 ### Tertiary:
 The final demographic applicable to find some beneficial use out of an application like this would be users in a 18+ bracket would may have an interest in educating themselves in on key contemporary topics.
+
+# Platform
+
+The application has been initially deployed on a iOS Mobile platform with potential for it to be deployed to android.The initial launch market for this application would be within European countries, with Ireland being the first primary market as this application is loosely designed around that of the Irish curriculum. The iOS operating system has a high percentage share in Europe, in Ireland alone it accounts for 42.47% (as of 2019) marketshare on mobile operating systems. 
+
+[iOS](http://i65.tinypic.com/ziwzg1.png) 
