@@ -64,3 +64,9 @@ As stated above, we are to target private schools. A membership fee of roughly 4
 
 There would also be the option to advertise this as a external apparatus for those who wish to use it at home, therefore putting the application on the app store at a slightly higher price of 6.99 a month. 
 
+# Legal Analysis
+
+In terms of legality issues there is little that has been identified as a possible problem for this application. Imagery of select figures such as JKF or Marlyn Monroe may be the only potential challenge, as long as they are not used in the context of defamation there is no immediate issue as these imagery are for the most part in the public domain.
+
+All content like this that is pulled from external sites in under a "CC" licensing, all original creators will be named. 
+
