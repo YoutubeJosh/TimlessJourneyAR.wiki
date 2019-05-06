@@ -27,9 +27,27 @@ The final demographic applicable to find some beneficial use out of an applicati
 
 # Platform
 
+### iOS in Europe
 The application has been initially deployed on a iOS Mobile platform with potential for it to be deployed to android.The initial launch market for this application would be within European countries, with Ireland being the first primary market as this application is loosely designed around that of the Irish curriculum. The iOS operating system has a high percentage share in Europe, in Ireland alone it accounts for 42.47% (as of 2019) marketshare on mobile operating systems. 
 
 ![iOS](http://i65.tinypic.com/ziwzg1.png)
+
+### Competitors:
+
+![Competitors](http://i64.tinypic.com/102tvkz.png)
+
+### Why is this needed?
+
+![WhyNeeded](http://i64.tinypic.com/2dtq2yh.png)
+
+### Feature Comparison
+
+Compared to the majority of applications in this space the features offered are similar. The distinction differences are listed below:
+
+* Offering off a physical story / text book
+* Application focuses on exam relevant material and history
+* Designed and marketed for exam goers as a interactive assistance tool
+
 
 # Marketing
 
