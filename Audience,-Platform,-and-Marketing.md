@@ -15,4 +15,4 @@ Timeless Journey aims at creating an interactive learning experience for users w
 
 **Demographic**
 
-![Demo_Graph](https://1drv.ms/u/s!AhL-HSck9a8e1jUHNbJk9LjuSizT?e=ahH808)
+![Demo_Graph](https://1drv.ms/u/s!AhL-HSck9a8e1jUHNbJk9LjuSizT)
