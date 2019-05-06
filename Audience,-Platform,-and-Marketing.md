@@ -1,6 +1,6 @@
 # Audience:
 
-**There is not just one learning style:**
+### There is not just one learning style:
 Recent studies have suggested that current methods of teaching (i.e text based learning )are vastly outdated and leave many learners at a disadvantage due to a curriculum not offering accessibility to varying learning styles that work better for other. There are currently several type of learners
 
 * Visual (Spatial)
@@ -13,6 +13,14 @@ Recent studies have suggested that current methods of teaching (i.e text based l
 
 Timeless Journey aims at creating an interactive learning experience for users while tackling the issue of  exclusion to learners of different academic abilities. 
 
-**Demographic**
+### Demographic
+The overall target market for this application is broad, it is applicable to users of all ages that have an interest in learning about specific topics or event that have occurred in contemporary history. For the sake of testing I have marginalised this into three different markets.
 
-![Demo_Graph](https://1drv.ms/u/s!AhL-HSck9a8e1jUHNbJk9LjuSizT)
+![Demo](http://i68.tinypic.com/34hhy4z.png)
+
+### Primary:
+The primary demographic applicable to benefit from this application is those aged 12 – 18, this would be targeting users currently studying history at a secondary school level. **Originally the target market** for this application was a younger audience, but after user feedback it was determined that this application would best suit those in a highschool due to the topics at hand being difficult for a younger individual to comprehend. The design has reflected this change in age group, marketing to a younger group is still feasible and design could be changed easily to reflect this. Current teaching methodologies are failing to engage student with their topics of interest. A more interactive approach would be beneficial to all.
+### Secondary:
+The secondary demographic applicable for this application is for children aged 6 – 11, this would cover the majority of those who are currently in primary education. The aim is that there would be a greater retention in students this age group as they would be fascinated with the novelty side of augmented reality. Design wise, the corresponding book is geared at a more child orientated audience.
+### Tertiary:
+The final demographic applicable to find some beneficial use out of an application like this would be users in a 18+ bracket would may have an interest in educating themselves in on key contemporary topics.
