@@ -7,10 +7,8 @@ This document logs varying different stages of the development cycle of this pro
 1. [Vision Statement](https://github.com/YoutubeJosh/TimlessJourneyAR/wiki/Vision-Statement)
 2. [Audience, Platform and Marketing](https://github.com/YoutubeJosh/TimlessJourneyAR/wiki/Audience,-Platform,-and-Marketing)
 3. Gameplay
-4. Characters (if applicable)
-5. Story (if applicable)
-6. World (if applicable)
-7. Media list
+4. World (if applicable)
+5. Media list
 
 
 
