@@ -29,4 +29,20 @@ The final demographic applicable to find some beneficial use out of an applicati
 
 The application has been initially deployed on a iOS Mobile platform with potential for it to be deployed to android.The initial launch market for this application would be within European countries, with Ireland being the first primary market as this application is loosely designed around that of the Irish curriculum. The iOS operating system has a high percentage share in Europe, in Ireland alone it accounts for 42.47% (as of 2019) marketshare on mobile operating systems. 
 
-[iOS](http://i65.tinypic.com/ziwzg1.png) 
+![iOS](http://i65.tinypic.com/ziwzg1.png)
+
+# Marketing
+
+### Value & Expected Growth
+The global VR /AR market was valued at $2.2 billion in 2016 and is expected to grow to $26.89 billion by the year 2022. Predicts $300 million in revenue for VR/AR educational software in 2020, and that figure is expected to grow to $700 million by 2025.
+
+### Target Market
+At initial launch the target market for this application would be those in secondary education currently studying history at both junior and senior cycle level. Roughly 68,000 sit the Junior Cert and Leaving Cert exams in this subject every year (combined). Though this is subject to change as history is not to be compulsory at Junior Cert level anymore. 
+
+As stated in my pitch, the primary target would be to market this to private institutes, these type of secondary school generate upwards of 225m annually. 
+
+### How?
+As stated above, we are to target private schools. A membership fee of roughly 4.99 per student per month would be  charged. History classes at junior cycle can have between 21 - 28 students and at senior cycle this can be 10 - 17 student, with multiple classes running at junior cycle. As stated, these would be the average class size, we would then take into consideration that there would be this amount of students for each year in the school taking said subject. 
+
+There would also be the option to advertise this as a external apparatus for those who wish to use it at home, therefore putting the application on the app store at a slightly higher price of 6.99 a month. 
+
