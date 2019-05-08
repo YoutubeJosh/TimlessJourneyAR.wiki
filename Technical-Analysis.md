@@ -16,3 +16,18 @@ ARCore uses three key capabilities to integrate virtual content with the real wo
 Build unparalleled augmented reality experiences for hundreds of millions of users on iOS — the biggest AR platform in the world. With ARKit 2 on iOS 12, your AR apps can now be experienced by multiple users simultaneously, and resumed at a later time in the same state. You can also incorporate real-world objects into your AR experiences, giving your users even greater immersive opportunities
 
 Building upon open Universal Scene Description, usdz is the new file format for displaying and sharing 3D content natively in iOS, with optimizations for storage and sharing. On iOS 12, built-in apps such as Safari, Messages, Mail, News, and Notes can natively Quick Look usdz files of virtual objects in 3D or AR. You can embed Quick Look views in your apps, too. Users see incredible detailed renderings, including reflections of real world surroundings in shiny virtual objects.
+
+# Prototype V1 & V2
+
+### Original Concept
+
+In my initial presentation of the application it was going to be created using Vuforia in combination with Unity3D for rapid development. 
+
+![OGTools](http://i63.tinypic.com/2ywxw1x.png)
+
+### Finished Concept
+For the creation of the finalized concept the following technical aspects where considered and used:
+
+* ARKit as the framework in XCode using Swift
+* Adobe InDesign for the creator of the physical book
+* Figma for UI prototyping. 
