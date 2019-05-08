@@ -2,7 +2,7 @@
 
 The core functionality of this game is that is acts as a augmented reality application that scans marked items on a physical book allowing for a greater dimension of immersion and interactivity for the end user when studying a specific topic. 
 
-# Description & Interfaces:
+# Description, Interfaces & Controls:
 
 ## Application
 
@@ -64,5 +64,11 @@ As stated above the core functionality of the application is that it allows a us
 ![JFK](http://i65.tinypic.com/xm3k20.png)
 ![CUBA](http://i65.tinypic.com/xvlmp.png)
 
+*Once a user has selected there topic or character of choice they are brought to a Wiki like page in relation to them.
+*The Wiki provides additional information
+*It suggests related topics or event i.e JFK is associated with the Cuba Missile Crisis
+*Audio function is available for users to listen back to content instead of reading
+*External links to additional content is presented
+* Users are given the option at the top to view other points that are related. 
 
 
