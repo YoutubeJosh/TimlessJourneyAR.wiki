@@ -28,11 +28,29 @@ As stated above the core functionality of the application is that it allows a us
 * Home screen allows a user to Scan and Learn from marked tags on the book.
 * Additional Facts allows a user to access an internal wiki
 * Save notes allows for snippets and highlights of facts to be saved by the user, specific to there account. 
+* You will notice that on the green bar at the end is quick select options for the core functions, this is evident on everypage
 
 ### Scan and Learn
 
 ![Scan](http://i63.tinypic.com/23k6f84.png)
 ![Scanned](http://i68.tinypic.com/33e6j2q.jpg)
 ![Facts](http://i66.tinypic.com/2yjsu48.png)
+
+* Scan and learn page allows a user to interact with augmented reality objects. 
+* They can pinch, zoom , pan etc objects
+* Depending on the marker it will varying from 3D objects to Informative Videos
+* If 3D objects are selected than animation and facts can be displayed as evident in the stills above. 
+
+### Additional Facts - Selection Screen
+
+![Sel](http://i67.tinypic.com/2962brt.png)
+![yrae](http://i67.tinypic.com/2a4wpw0.png)
+
+
+* Once a user has navigated to the "Additional Facts" screen they will be presented with an option to select Key Character or Events
+* Characters focus on individuals i.e JFK
+* Events focus on a certain thing that took place i.e Vietnam War
+* Once they have made a selection the user will be be prompted to selected which decade they are studying, all events and figures are catergorized into decades of relevance
+
 
 
