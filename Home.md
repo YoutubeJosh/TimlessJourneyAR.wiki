@@ -6,7 +6,7 @@ This document logs varying different stages of the development cycle of this pro
 
 1. [Vision Statement & Experiential Synopsis](https://github.com/YoutubeJosh/TimlessJourneyAR/wiki/Vision-Statement-&-Experiential-Synopsis)
 2. [Audience, Platform, Marketing and Legal Analysis](https://github.com/YoutubeJosh/TimlessJourneyAR/wiki/Audience,-Platform,-Marketing-and-Legal-Analysis)
-3. [Gameplay, Interfacts, Modes & Flowchart](https://github.com/YoutubeJosh/TimlessJourneyAR/wiki/Gamplay)
+3. [Gameplay, Interfaces, Modes & Flowchart](https://github.com/YoutubeJosh/TimlessJourneyAR/wiki/Gamplay)
 4. 
 
 
