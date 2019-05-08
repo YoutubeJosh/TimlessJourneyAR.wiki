@@ -83,3 +83,7 @@ As stated above the core functionality of the application is that it allows a us
 * Any of the icons marked are 3D objects i.e the helicopter. 
 
 # Controls and Flowcharts
+
+![Flow](http://i68.tinypic.com/4huo3.png)
+
+* User Flow chart for core functionality of the application - Scanning AR Elements
