@@ -2,7 +2,7 @@
 
 The core functionality of this game is that is acts as a augmented reality application that scans marked items on a physical book allowing for a greater dimension of immersion and interactivity for the end user when studying a specific topic. 
 
-# Description, Interfaces & Controls:
+# Description, Interfaces & Modes:
 
 ## Application
 
@@ -77,3 +77,9 @@ As stated above the core functionality of the application is that it allows a us
 ![2](http://i64.tinypic.com/6rrofn.png)
 ![3](http://i66.tinypic.com/209t1j7.png)
 ![4](http://i65.tinypic.com/zu61x4.png)
+
+* The design for the book was revamped after focus groups and user testing. It was decided this would benefit better as a text book for those in secondary school education.
+* Video points are marked accordingly, when a user uses the corresponding application they are presented with video content relevant to the page and topic.
+* Any of the icons marked are 3D objects i.e the helicopter. 
+
+# Controls and Flowcharts
