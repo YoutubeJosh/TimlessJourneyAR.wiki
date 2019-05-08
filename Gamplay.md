@@ -52,5 +52,17 @@ As stated above the core functionality of the application is that it allows a us
 * Events focus on a certain thing that took place i.e Vietnam War
 * Once they have made a selection the user will be be prompted to selected which decade they are studying, all events and figures are catergorized into decades of relevance
 
+### Additional Facts - Selection of Key Character or Event
+
+![Char](http://i64.tinypic.com/2npwkg.png)
+![event](http://i63.tinypic.com/2503w4g.png)
+
+*Once a decade has been selected a user is presented with a selection of character or events that are relevant to the era that they are studying. If a user selects one it will bring them to a corresponding wiki page. 
+
+### Additional Facts - When you have selected a Key Character or Event
+
+![JFK](http://i65.tinypic.com/xm3k20.png)
+![CUBA](http://i65.tinypic.com/xvlmp.png)
+
 
 
